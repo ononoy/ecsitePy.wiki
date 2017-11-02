@@ -1,1 +1,3 @@
-Welcome to the ecsitePy wiki!
+Django Oscar は、ECサイトを構築・運営するために必要な多くの機能が盛り込まれた、オープンソースで Django 製の ECパッケージです。ライセンスは修正BSDライセンス（New BSD license）で、商用利用も可能。
+
+機能の詳細については、まとめていく予定です。
